@@ -1,4 +1,4 @@
-# $TYPING... — One-Line Memecoin Pitch
+# memecoin-pitch-20261208
 
 Three dots, no message: a memecoin whose entire market cap is pure
 anticipation, with a solemn promise to never actually send.
